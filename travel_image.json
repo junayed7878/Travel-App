@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Cox's Bazar Sea Beach",
+    "location": "Cox's Bazar",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Coxs_Bazar_Sea_Beach_1280p.jpg",
+    "price": "2500 BDT",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Saint Martin's Island",
+    "location": "Teknaf",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Saint_Martin_Island_Bangladesh_1280p.jpg",
+    "price": "3500 BDT",
+    "rating": 4.9
+  },
+  {
+    "id": 3,
+    "name": "Sajek Valley",
+    "location": "Rangamati",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sajek_Valley_Scenery_1280p.jpg",
+    "price": "3000 BDT",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Jaflong",
+    "location": "Sylhet",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Jaflong_Sylhet_1280p.jpg",
+    "price": "1800 BDT",
+    "rating": 4.5
+  },
+  {
+    "id": 5,
+    "name": "Ratargul Swamp Forest",
+    "location": "Sylhet",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ratargul_Swamp_Forest_1280p.jpg",
+    "price": "1500 BDT",
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Kuakata Sea Beach",
+    "location": "Patuakhali",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kuakata_Beach_1280p.jpg",
+    "price": "2000 BDT",
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "name": "Bandarban Nilgiri",
+    "location": "Bandarban",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Nilgiri_Bandarban_1280p.jpg",
+    "price": "2800 BDT",
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "name": "Sundarbans Mangrove Forest",
+    "location": "Khulna",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sundarbans_Mangrove_1280p.jpg",
+    "price": "4000 BDT",
+    "rating": 4.9
+  },
+  {
+    "id": 9,
+    "name": "Patenga Beach",
+    "location": "Chattogram",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Patenga_Beach_Chittagong.jpg",
+    "price": "1200 BDT",
+    "rating": 4.4
+  },
+  {
+    "id": 10,
+    "name": "Kaptai Lake",
+    "location": "Rangamati",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Kaptai_Lake_Scenic_View.jpg",
+    "price": "1700 BDT",
+    "rating": 4.6
+  },
+  {
+    "id": 11,
+    "name": "Bichanakandi",
+    "location": "Sylhet",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bichanakandi_View.jpg",
+    "price": "1600 BDT",
+    "rating": 4.5
+  },
+  {
+    "id": 12,
+    "name": "Tanguar Haor",
+    "location": "Sunamganj",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tanguar_Haor_View_1280p.jpg",
+    "price": "2200 BDT",
+    "rating": 4.7
+  },
+  {
+    "id": 13,
+    "name": "Bangladesh National Parliament",
+    "location": "Dhaka",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/National_Parliament_House_Dhaka_1280p.jpg",
+    "price": "500 BDT",
+    "rating": 4.3
+  },
+  {
+    "id": 14,
+    "name": "Ahsan Manzil",
+    "location": "Dhaka",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ahsan_Manzil_Pink_Palace.jpg",
+    "price": "300 BDT",
+    "rating": 4.2
+  },
+  {
+    "id": 15,
+    "name": "Lalakhal",
+    "location": "Sylhet",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lalakhal_River_Sylhet.jpg",
+    "price": "1800 BDT",
+    "rating": 4.6
+  },
+  {
+    "id": 16,
+    "name": "Mahasthangarh",
+    "location": "Bogra",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mahasthangarh_Bogra_1280p.jpg",
+    "price": "600 BDT",
+    "rating": 4.3
+  },
+  {
+    "id": 17,
+    "name": "Paharpur Buddhist Bihar",
+    "location": "Naogaon",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Somapura_Mahavihara_1280p.jpg",
+    "price": "1200 BDT",
+    "rating": 4.5
+  },
+  {
+    "id": 18,
+    "name": "Sitakunda Eco Park",
+    "location": "Chattogram",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Sitakunda_Eco_Park_Waterfall.jpg",
+    "price": "900 BDT",
+    "rating": 4.4
+  },
+  {
+    "id": 19,
+    "name": "Shalban Bihar",
+    "location": "Comilla",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Shalban_Bihar_Comilla_1280p.jpg",
+    "price": "700 BDT",
+    "rating": 4.2
+  },
+  {
+    "id": 20,
+    "name": "Nafakhum Waterfall",
+    "location": "Bandarban",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nafakhum_Waterfall_1280p.jpg",
+    "price": "2500 BDT",
+    "rating": 4.8
+  },
+  {
+    "id": 21,
+    "name": "Hum Hum Waterfall",
+    "location": "Moulvibazar",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hum_Hum_Waterfall_Sylhet.jpg",
+    "price": "2300 BDT",
+    "rating": 4.6
+  },
+  {
+    "id": 22,
+    "name": "Nilachal",
+    "location": "Bandarban",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nilachal_Bandarban_View.jpg",
+    "price": "2000 BDT",
+    "rating": 4.7
+  },
+  {
+    "id": 23,
+    "name": "Kantajew Temple",
+    "location": "Dinajpur",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Kantajew_Temple_Dinajpur_1280p.jpg",
+    "price": "700 BDT",
+    "rating": 4.3
+  },
+  {
+    "id": 24,
+    "name": "Barisal Floating Market",
+    "location": "Barisal",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Barishal_Floating_Market.jpg",
+    "price": "900 BDT",
+    "rating": 4.5
+  },
+  {
+    "id": 25,
+    "name": "Cherapunji View Point (Border)",
+    "location": "Sylhet",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Cherapunji_View_Point_Bangladesh.jpg",
+    "price": "1500 BDT",
+    "rating": 4.4
+  }
+]
